@@ -1,0 +1,6 @@
+{
+    "provider": "gemini", 
+    "ollama_model": "phi3",
+    "ollama_url": "http://localhost:11434/api/generate",
+    "context_radius": 1
+}
